@@ -2,4 +2,4 @@ The Horn of the Grain is an upgraded form of the Horn of the Wild that uproots a
 
 There is a catch, however; The horn can only draw ambient mana directly from flowers. It will not accept mana tablets, mana pools, sparks, mana spreaders, or any other type of portable or otherwise non-portable mana forms. The horn will search for nearby flowers in a nearby radius and use their internal mana buffer to power the horn.
 
-![](https://imgur.com/a/QsHsvAg)
+![Recipe:](https://imgur.com/a/QsHsvAg)
